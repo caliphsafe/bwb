@@ -1,0 +1,13 @@
+import Link from 'next/link';
+import Icon from '../components/Icon';
+import ProductCard from '../components/ProductCard';
+import GymCards from '../components/GymCards';
+import {catalog} from '../lib/shopify';
+export const dynamic='force-dynamic';
+export default async function Home(){const {products,status}=await catalog();return <>
+ <section className="hero"><div className="hero-copy"><div className="flag-rule" aria-hidden="true"><i/><i/><i/></div><h1>Built for <br/>the work.</h1><p>Body Work Boxing gloves. <br/>Rooted in the ring since 2019.</p><Link className="btn primary" href="/shop">Shop gloves <Icon name="arrow"/></Link></div><div className="hero-image"><img src="/images/gloves.webp" alt="Body Work Boxing signature black and neon yellow boxing gloves"/></div><div className="hero-caption">Body Work Boxing <span>02360</span></div></section>
+ <section className="shop-section wrap"><div className="section-heading"><h2>Boxing gloves</h2><Link className="link-arrow" href="/shop">Shop all <Icon name="arrow"/></Link></div>
+ {products.length?<div className={'product-grid '+(products.length===1?'single-product':'')}>{products.slice(0,4).map(p=><ProductCard key={p.id} product={p}/>)}{products.length===1&&<div className="collection-story"><div className="flag-rule"><i/><i/><i/></div><h3>From our ring to yours.</h3><p>Body Work Boxing brings the spirit of our Plymouth gym to the gear you take into your own training.</p><Link className="link-arrow" href={"/products/"+products[0].handle}>Explore the gloves <Icon name="arrow"/></Link></div>}</div>:<p className="notice">{status==='error'?'The shop is temporarily unavailable. Please check back soon.':'Our online collection is coming soon.'}</p>}</section>
+ <section className="story-split"><div className="story-photo"><img src="/images/community.webp" alt="Body Work Boxing community celebrating in the gym" loading="lazy"/></div><div className="story-copy"><div className="flag-rule"><i/><i/><i/></div><h2>Born in the boxing gym.</h2><p>Since 2019, Body Work Boxing has brought boxers together in Plymouth, Massachusetts. From first-time students to experienced fighters, our community is built on commitment to the sport.</p><Link className="btn outline-light" href="/about">Our story <Icon name="arrow"/></Link></div></section>
+ <section className="wrap programs-section"><div className="section-heading"><h2>Train with us</h2><Link className="link-arrow" href="/gym">View the gym <Icon name="arrow"/></Link></div><GymCards/></section>
+ <section className="visit-strip"><div className="wrap visit-inner"><div><h2>Visit the gym</h2><p>102 Hedges Pond Road, Plymouth, MA</p></div><Link href="/contact" className="btn outline">Get in touch <Icon name="arrow"/></Link></div></section></>}

@@ -1,0 +1,4 @@
+import Link from 'next/link';
+import Icon from './Icon';
+import {money} from '../lib/commerce';
+export default function ProductCard({product:p}){const image=p.featuredImage||p.images?.nodes?.[0];return <Link href={'/products/'+p.handle} className="product-card"><div className="product-image">{image?<img src={image.url} alt={image.altText||p.title} loading="lazy"/>:<div className="no-image">Image unavailable</div>}<span className="product-arrow"><Icon name="arrow"/></span></div><div className="product-caption"><div><h3>{p.title}</h3>{p.preview?<p>Black / Neon yellow</p>:<p>{p.availableForSale?'':'Sold out'}</p>}</div>{!p.preview&&<span className="price">{p.priceRange.minVariantPrice.amount!==p.priceRange.maxVariantPrice.amount?'From ':''}{money(p.priceRange.minVariantPrice)}</span>}</div></Link>}

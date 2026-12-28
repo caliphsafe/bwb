@@ -1,0 +1,6 @@
+import Link from 'next/link';
+import GymCards from '../../components/GymCards';
+import {programs} from '../../lib/content';
+import Icon from '../../components/Icon';
+export const metadata={title:'Boxing gym in Plymouth, MA',alternates:{canonical:'/gym'}};
+export default function Gym(){return <><section className="story-split gym-hero"><div className="story-copy"><div className="flag-rule"><i/><i/><i/></div><h1>Train at Body Work Boxing.</h1><p>Boxing classes and personal coaching for beginners and experienced boxers in Plymouth, Massachusetts.</p><Link className="btn primary" href="/contact">Get started <Icon name="arrow"/></Link></div><div className="story-photo"><img src="/images/adults.webp" alt="Adult boxing group at the gym"/></div></section><section className="wrap programs-section"><div className="section-heading"><h2>Find your program</h2></div><GymCards/></section><section className="wrap schedule"><h2>Schedule &amp; pricing</h2><div className="schedule-grid">{programs.map(p=><div key={p.slug}><h3>{p.title}</h3><p>{p.ages}</p><dl>{p.times.map(([d,t])=><div key={d}><dt>{d}</dt><dd>{t}</dd></div>)}</dl><dl>{p.prices.map(([d,t])=><div key={d}><dt>{d}</dt><dd>{t}</dd></div>)}</dl><Link href={'/'+p.slug} className="link-arrow">View program <Icon name="arrow"/></Link></div>)}</div></section></>}

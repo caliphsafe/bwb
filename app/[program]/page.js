@@ -1,0 +1,7 @@
+import {notFound} from 'next/navigation';
+import Link from 'next/link';
+import {programs} from '../../lib/content';
+import Icon from '../../components/Icon';
+export function generateStaticParams(){return programs.map(p=>({program:p.slug}))}
+export async function generateMetadata({params}){const {program}=await params;const p=programs.find(x=>x.slug===program);return p?{title:p.title+' classes in Plymouth, MA',description:p.description,alternates:{canonical:'/'+p.slug}}:{};}
+export default async function ProgramPage({params}){const {program}=await params;const p=programs.find(x=>x.slug===program);if(!p)notFound();return <><section className="story-split program-hero"><div className="story-photo"><img src={p.image} alt={p.alt}/></div><div className="story-copy"><Link href="/gym" className="back-link">The gym</Link><h1>{p.title}</h1><p>{p.ages}</p><p>{p.description}</p><Link className="btn primary" href="/contact">Get started <Icon name="arrow"/></Link></div></section><section className="wrap program-schedule"><div><h2>Class times</h2><dl>{p.times.map(([d,t])=><div key={d}><dt>{d}</dt><dd>{t}</dd></div>)}</dl></div><div><h2>Pricing</h2><dl>{p.prices.map(([d,t])=><div key={d}><dt>{d}</dt><dd>{t}</dd></div>)}</dl></div><div><h2>First class</h2><p>Bring comfortable training clothes, shoes and water. Gloves and wraps are available for your first class.</p><Link className="link-arrow" href="/faqs">Frequently asked questions <Icon name="arrow"/></Link></div></section></>}

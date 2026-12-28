@@ -1,13 +1,22 @@
 import Link from 'next/link';
 import Icon from '../components/Icon';
 import ProductCard from '../components/ProductCard';
-import GymCards from '../components/GymCards';
 import {catalog} from '../lib/shopify';
+import {money} from '../lib/commerce';
 export const dynamic='force-dynamic';
-export default async function Home(){const {products,status}=await catalog();return <>
- <section className="hero"><div className="hero-copy"><div className="flag-rule" aria-hidden="true"><i/><i/><i/></div><h1>Built for <br/>the work.</h1><p>Body Work Boxing gloves. <br/>Rooted in the ring since 2019.</p><Link className="btn primary" href="/shop">Shop gloves <Icon name="arrow"/></Link></div><div className="hero-image"><img src="/images/gloves.webp" alt="Body Work Boxing signature black and neon yellow boxing gloves"/></div><div className="hero-caption">Body Work Boxing <span>02360</span></div></section>
- <section className="shop-section wrap"><div className="section-heading"><h2>Boxing gloves</h2><Link className="link-arrow" href="/shop">Shop all <Icon name="arrow"/></Link></div>
- {products.length?<div className={'product-grid '+(products.length===1?'single-product':'')}>{products.slice(0,4).map(p=><ProductCard key={p.id} product={p}/>)}{products.length===1&&<div className="collection-story"><div className="flag-rule"><i/><i/><i/></div><h3>From our ring to yours.</h3><p>Body Work Boxing brings the spirit of our Plymouth gym to the gear you take into your own training.</p><Link className="link-arrow" href={"/products/"+products[0].handle}>Explore the gloves <Icon name="arrow"/></Link></div>}</div>:<p className="notice">{status==='error'?'The shop is temporarily unavailable. Please check back soon.':'Our online collection is coming soon.'}</p>}</section>
- <section className="story-split"><div className="story-photo"><img src="/images/community.webp" alt="Body Work Boxing community celebrating in the gym" loading="lazy"/></div><div className="story-copy"><div className="flag-rule"><i/><i/><i/></div><h2>Born in the boxing gym.</h2><p>Since 2019, Body Work Boxing has brought boxers together in Plymouth, Massachusetts. From first-time students to experienced fighters, our community is built on commitment to the sport.</p><Link className="btn outline-light" href="/about">Our story <Icon name="arrow"/></Link></div></section>
- <section className="wrap programs-section"><div className="section-heading"><h2>Train with us</h2><Link className="link-arrow" href="/gym">View the gym <Icon name="arrow"/></Link></div><GymCards/></section>
- <section className="visit-strip"><div className="wrap visit-inner"><div><h2>Visit the gym</h2><p>102 Hedges Pond Road, Plymouth, MA</p></div><Link href="/contact" className="btn outline">Get in touch <Icon name="arrow"/></Link></div></section></>}
+export default async function Home(){
+ const {products,status}=await catalog();
+ const featured=products.find(p=>p.availableForSale)||products[0];
+ const photo=featured?.featuredImage||featured?.images?.nodes?.[0];
+ const destination=featured?'/products/'+featured.handle:'/shop';
+ return <div className="fight-home">
+ <section className="fight-hero">
+ <div className="fight-headline"><h1>Boxing<br/>gloves<span>.</span></h1><div className="fight-intro"><p>From Body Work Boxing in Plymouth, Massachusetts.</p><Link className="btn primary" href={destination}>Explore gloves <Icon name="arrow"/></Link></div></div>
+ <div className="fight-stage"><div className="ring-lines" aria-hidden="true"><i/><i/><i/></div><div className="fight-stage-photo"><img src={photo?.url||'/images/gloves.webp'} alt={photo?.altText||'Body Work Boxing gloves'} fetchPriority="high"/></div><div className="fight-stage-caption"><div><strong>{featured?.title||'Body Work Boxing'}</strong>{featured&&!featured.preview&&<p>{money(featured.priceRange.minVariantPrice)}</p>}</div><Link href={destination} aria-label="View boxing gloves"><Icon name="arrow" size={28}/></Link></div></div>
+ </section>
+ {products.length>1&&<section className="wrap fight-collection"><div className="section-heading"><h2>Shop the collection</h2><Link href="/shop" className="link-arrow">View all <Icon name="arrow"/></Link></div><div className="product-grid">{products.slice(0,4).map(p=><ProductCard key={p.id} product={p}/>)}</div></section>}
+ <section className="fight-guide wrap"><h2>Find your gloves.</h2><div><h3>Glove weight</h3><p>Gloves are measured in ounces. Ask your coach which weight is appropriate for your training.</p></div><div><h3>Fit and closure</h3><p>Consider your hand wraps, wrist fit and whether you prefer lace-up or hook-and-loop gloves.</p><Link className="link-arrow" href="/contact">Ask a coach <Icon name="arrow"/></Link></div></section>
+ <section className="fight-documentary"><img src="/images/adults.webp" alt="Boxers training at Body Work Boxing" loading="lazy"/><div className="fight-documentary-copy"><h2>Inside<br/>the ring.</h2><p>Body Work Boxing has been part of the Plymouth boxing community since 2019.</p><Link className="btn outline-light" href="/about">Meet Body Work Boxing <Icon name="arrow"/></Link></div></section>
+ <section className="fight-training wrap"><div className="fight-training-intro"><h2>Train in<br/>Plymouth.</h2><p>102 Hedges Pond Road<br/>Plymouth, MA 02360</p><Link className="link-arrow" href="/gym">Schedule and pricing <Icon name="arrow"/></Link></div><div className="fight-programs">{[['Adult boxing','/adult-classes','adults'],['Kids boxing','/kids-classes','kids'],['Private lessons','/private-lessons','private']].map(([title,href,photo])=><Link key={href} href={href}><img src={'/images/'+photo+'.webp'} alt="" loading="lazy"/><h3>{title}</h3><Icon name="arrow" size={24}/></Link>)}</div></section>
+ </div>
+}

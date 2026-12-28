@@ -1,6 +1,6 @@
 # Component contracts
-- Header: original logo, Shop/Gym/About/Contact, search and bag; mobile disclosure, keyboard-accessible buttons.
-- Hero: responsive, product-first editorial split; local photo, simple shop CTA.
+- Header: client-selected updated logo, Shop/Gym/About/Contact, search and bag; mobile disclosure, keyboard-accessible buttons.
+- Hero: asymmetric editorial product stage, live featured image and product link; one product is not duplicated in a grid.
 - ProductCard: canonical /products/[handle], image, title, live price only if available.
 - ProductDetail: gallery, live options, exact variant availability, quantity, add-to-bag; preview displays contact CTA instead.
 - Cart: persisted Shopify cart ID and server-authoritative lines; quantity updates and remove; checkoutUrl from API only; error and empty state.

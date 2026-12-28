@@ -6,3 +6,7 @@
 - [ ] Live Shopify checkout, inventory, taxes, shipping and payment: pending merchant configuration.
 - [ ] Verify current public gym details with owner; confirm rights to use all photography.
 - [ ] Confirm domain redirects, social catalogs, purchase attribution and policies before launch.
+
+## Revision 2
+- [ ] New layout build, rendered desktop/mobile checks and interaction review pending.
+- [ ] Replace navigation-sized logo with higher-resolution optimized asset before final approval.

@@ -28,8 +28,9 @@ export default function Header(){
     <button onClick={()=>{setSearch(true);setMenu(false)}}><Icon name="search"/>Search</button>
     <button onClick={openBag}><Icon name="bag"/>Bag{quantity>0?' ('+quantity+')':''}</button>
    </div>
-   <div className="rail-location">Plymouth, MA<br/>Est. 2019</div>
+   {path!=='/'&&<div className="rail-location">Plymouth, MA<br/>Est. 2019</div>}
   </header>
+  {path!=='/'&&path!=='/shop'&&<Link className="mobile-brand" href="/" aria-label="Body Work Boxing home"><img src="/images/brand.png" alt="Body Work Boxing"/></Link>}
   <nav className="mobile-dock" aria-label="Mobile navigation">
    <Link href="/shop" aria-current={isActive(path,'/shop')?'page':undefined}><RailIcon name="gloves"/><span>Shop</span></Link>
    <Link href="/gym" aria-current={isActive(path,'/gym')?'page':undefined}><RailIcon name="gym"/><span>Gym</span></Link>

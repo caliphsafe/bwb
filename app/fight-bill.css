@@ -17,7 +17,7 @@ a,button{touch-action:manipulation}
 .rail-tools button{min-height:46px;display:flex;align-items:center;gap:10px;padding:8px 4px;border:0;background:transparent;font-weight:700;text-align:left;font-size:14px}
 .rail-tools button:hover{color:var(--red)}
 .rail-location{font-size:11px;font-weight:700;line-height:1.45;color:#535760}
-.mobile-dock{display:none}
+.mobile-dock,.mobile-brand{display:none}
 .corner-menu{border:0;padding:0;margin:0 0 0 auto;inset:0 0 0 auto;max-width:min(95vw,560px);width:100%;height:100%;max-height:100%;background:var(--paper);color:var(--navy);overflow:auto}
 .corner-menu::backdrop{background:#07122ba6}
 .corner-menu-content{padding:28px 30px 40px}
@@ -33,7 +33,7 @@ a,button{touch-action:manipulation}
 /* One continuous folded fight bill. The original logo and product carry the imagery. */
 .bwb-home{overflow:hidden}
 .fight-bill{min-height:min(920px,100svh);isolation:isolate;position:relative;display:flex;flex-direction:column;align-items:stretch;padding:clamp(19px,2.5vh,32px) clamp(22px,3vw,50px) clamp(20px,3vh,36px);background:var(--paper);overflow:hidden}
-.fight-bill::after{content:"";position:absolute;inset:0;background-image:radial-gradient(#1117350b .55px,transparent .7px);background-size:5px 5px;pointer-events:none;z-index:-1}
+
 .bill-stripes{position:absolute;inset:0 0 auto;height:38%;overflow:hidden;pointer-events:none;z-index:-1}
 .bill-stripes i{position:absolute;display:block;background:var(--red);height:clamp(13px,3.4vw,48px);width:44%;transform:skewY(-11deg)}
 .bill-stripes i:nth-child(1){left:-24%;top:26%}
@@ -41,12 +41,12 @@ a,button{touch-action:manipulation}
 .bill-stripes i:nth-child(3){right:-28%;top:10%}
 .bill-stripes i:nth-child(4){right:-23%;top:32%}
 .bill-masthead{position:relative;width:100%;display:flex;justify-content:center;align-items:center}
-.bill-logo{width:min(55%,650px);height:min(34vh,350px);object-fit:contain;display:block;filter:drop-shadow(0 4px 0 #071b3310)}
-.bill-stage{position:relative;container-type:inline-size;display:flex;align-items:center;justify-content:center;isolation:isolate;flex:1;min-height:0}
-.bill-stage h1{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);font-size:clamp(55px,8.9cqw,140px);line-height:.85;letter-spacing:-.035em;display:flex;justify-content:space-between;align-items:center;z-index:0;color:var(--navy);pointer-events:none}
-.bill-stage h1 span{display:block}
-.bill-gloves{width:min(54%,580px);max-height:min(51vh,585px);display:grid;place-items:center;position:relative;z-index:1;mix-blend-mode:multiply;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.bill-gloves img{width:100%;max-height:min(51vh,585px);object-fit:contain}
+.bill-logo{width:min(55%,650px);height:min(38vh,384px);object-fit:contain;display:block;filter:drop-shadow(0 4px 0 #071b3310)}
+.bill-stage{position:relative;container-type:inline-size;display:flex;align-items:center;justify-content:center;isolation:isolate;flex:1;min-height:0;background:var(--paper)}
+.bill-stage h1{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);font-size:clamp(55px,11.2cqw,152px);line-height:.85;letter-spacing:-.035em;display:flex;justify-content:space-between;align-items:center;z-index:0;color:var(--navy);pointer-events:none}
+.bill-stage h1 span{display:block}.bill-stage h1 span:first-child{transform:translateY(-.28em)}.bill-stage h1 span:last-child{transform:translateY(.28em)}
+.bill-gloves{width:min(54%,580px);max-height:min(47vh,585px);display:grid;place-items:center;position:relative;z-index:1;mix-blend-mode:multiply;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.bill-gloves img{width:100%;max-height:min(47vh,585px);object-fit:contain}
 .bill-gloves:hover{transform:scale(1.025)}
 .bill-actions{position:relative;z-index:2;display:grid;grid-template-columns:1fr auto 1fr;gap:15px;align-items:end;margin-top:3px}
 .bill-origin{font-size:12px;line-height:1.6;letter-spacing:.02em}
@@ -126,7 +126,7 @@ a,button{touch-action:manipulation}
 @media(min-width:1000px) and (min-height:940px){.fight-bill{min-height:900px}}
 @media(max-width:999px){
  :root{--rail:0px;--space:clamp(20px,4vw,34px)}
- .corner-rail{display:none}
+ .corner-rail{display:none}.mobile-brand{display:flex;justify-content:center;align-items:center;min-height:110px;padding:12px 20px;background:var(--paper);border-bottom:1px solid var(--line)}.mobile-brand img{width:min(42vw,180px);height:auto}
  .mobile-dock{position:fixed;z-index:30;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(4,1fr);background:var(--navy);color:#fff;padding:0 0 env(safe-area-inset-bottom,0px);box-shadow:0 -3px 18px #0c1b3b22}
  .mobile-dock>a,.mobile-dock>button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:transparent;border:0;color:white;font:700 11px/1.2 DM,sans-serif;min-height:62px;max-width:100%;padding:8px 3px}
  .mobile-dock>a[aria-current="page"]{background:var(--red)}
@@ -134,7 +134,7 @@ a,button{touch-action:manipulation}
  .fight-bill{min-height:auto;padding:25px var(--space) 30px}
  .bill-logo{width:min(65%,560px);height:auto;max-height:300px}
  .bill-stage{flex:none;min-height:0}
- .bill-stage h1{font-size:8.8cqw}
+ .bill-stage h1{font-size:9.7cqw}
  .bill-gloves{width:54%;max-height:none}.bill-gloves img{max-height:none}
  .corner-work{min-height:460px}
  .corner-work-content{padding:35px 25px}
@@ -151,7 +151,7 @@ a,button{touch-action:manipulation}
  .bill-logo{width:min(91%,400px);height:clamp(190px,32svh,260px);max-height:none}
  .bill-stage{display:flex;flex-direction:column;gap:0;margin-top:8px}
  .bill-stage h1{position:relative;transform:none;top:auto;left:auto;right:auto;display:flex;justify-content:center;gap:.18em;white-space:nowrap;width:100%;font-size:clamp(52px,13.7cqw,87px);letter-spacing:-.045em;margin:0}
- .bill-gloves{width:min(100%,390px);margin-top:-1px}
+ .bill-stage h1 span:first-child,.bill-stage h1 span:last-child{transform:none}.bill-gloves{width:min(100%,390px);margin-top:-1px}
  .bill-gloves img{width:100%;height:min(39svh,355px);object-fit:contain}
  .bill-actions{grid-template-columns:1fr 1fr;align-items:center;gap:17px 12px;margin-top:5px}
  .bill-actions .fight-ticket{grid-column:1/-1;grid-row:1;width:100%;min-height:59px}

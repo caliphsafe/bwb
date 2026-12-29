@@ -9,3 +9,5 @@
 - All interactions are keyboard reachable, clear focus, no hidden hover-only actions.
 
 - Fight-poster home: layered decorative SVG/CSS flag motifs, direct product and shop links, accessible native glove guide disclosures, documentary gym story and program links.
+
+- RingShowcase: real catalog photos, optional thumbnails, toggle image zoom, product link and four navigation corners. CornerGuide: three training contexts with general coach-led advice, no invented product recommendations.

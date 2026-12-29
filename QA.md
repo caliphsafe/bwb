@@ -13,3 +13,6 @@
 
 ## Revision 3
 - [ ] Verify production build and desktop/mobile poster composition, keyboard navigation, guide disclosures and product links.
+
+## Revision 4
+- [ ] Verify build, arena composition at 320px through desktop, keyboard access, zoom toggle, image thumbnails, guide options, links and live Shopify checkout.

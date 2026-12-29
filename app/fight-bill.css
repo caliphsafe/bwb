@@ -1,0 +1,187 @@
+/* Ringside identity: continuous canvas, sculptural product stage and corner navigation */
+:root{--navy:#0c1b3b;--red:#c41422;--canvas:#f1eee6;--black:#101926;--line:#d5d2c9;--rail:174px;--space:clamp(20px,4vw,64px);--paper:#f1eee6}
+body{background:var(--paper);color:var(--navy)}
+#main,.brand-footer{margin-left:var(--rail)}
+#main{min-width:0}
+a,button{touch-action:manipulation}
+.corner-rail{position:fixed;inset:0 auto 0 0;width:var(--rail);z-index:30;background:#e6e2d8;color:var(--navy);border-right:1px solid #c6c3ba;display:flex;flex-direction:column;align-items:stretch;padding:23px 14px 19px;gap:20px}
+.rail-brand{display:block;width:100%;margin:0 auto;max-width:146px}
+.rail-brand img{width:100%;height:auto;object-fit:contain}
+.rail-nav{display:flex;flex:1;flex-direction:column;justify-content:center;gap:3px;margin-inline:-14px}
+.rail-nav a{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:12px 14px;font:400 24px/1.05 Bebas,sans-serif;letter-spacing:.015em;min-height:48px}
+.rail-nav a svg{opacity:0;transition:opacity .2s,transform .2s;transform:translateX(-5px)}
+.rail-nav a:hover,.rail-nav a:focus-visible{background:#d5d0c4}
+.rail-nav a[aria-current="page"]{background:var(--red);color:white}
+.rail-nav a[aria-current="page"] svg,.rail-nav a:hover svg,.rail-nav a:focus-visible svg{opacity:1;transform:none}
+.rail-tools{display:flex;flex-direction:column;gap:2px;border-top:1px solid #c6c3ba;padding-top:10px}
+.rail-tools button{min-height:46px;display:flex;align-items:center;gap:10px;padding:8px 4px;border:0;background:transparent;font-weight:700;text-align:left;font-size:14px}
+.rail-tools button:hover{color:var(--red)}
+.rail-location{font-size:11px;font-weight:700;line-height:1.45;color:#535760}
+.mobile-dock{display:none}
+.corner-menu{border:0;padding:0;margin:0 0 0 auto;inset:0 0 0 auto;max-width:min(95vw,560px);width:100%;height:100%;max-height:100%;background:var(--paper);color:var(--navy);overflow:auto}
+.corner-menu::backdrop{background:#07122ba6}
+.corner-menu-content{padding:28px 30px 40px}
+.corner-menu-top{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;margin-bottom:32px}
+.corner-menu-top img{width:180px;max-width:55vw}
+.corner-menu-top button{background:transparent}
+.menu-links a{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #b9b7ae;padding:15px 0;font:400 clamp(35px,7vw,60px)/1 Bebas,sans-serif}
+.menu-links a:hover,.menu-links a[aria-current="page"]{color:var(--red)}
+.menu-search-button{display:flex;gap:12px;align-items:center;background:transparent;border:0;padding:20px 0;font-weight:700}
+.corner-search label{display:block;font:400 40px/1.2 Bebas,sans-serif;margin-bottom:14px}
+.corner-search>div{display:flex;gap:8px}
+.corner-search input{min-width:0;flex:1;padding:12px;border:1px solid #a6a6a2;background:#fff}
+/* One continuous folded fight bill. The original logo and product carry the imagery. */
+.bwb-home{overflow:hidden}
+.fight-bill{min-height:min(920px,100svh);isolation:isolate;position:relative;display:flex;flex-direction:column;align-items:stretch;padding:clamp(19px,2.5vh,32px) clamp(22px,3vw,50px) clamp(20px,3vh,36px);background:var(--paper);overflow:hidden}
+.fight-bill::after{content:"";position:absolute;inset:0;background-image:radial-gradient(#1117350b .55px,transparent .7px);background-size:5px 5px;pointer-events:none;z-index:-1}
+.bill-stripes{position:absolute;inset:0 0 auto;height:38%;overflow:hidden;pointer-events:none;z-index:-1}
+.bill-stripes i{position:absolute;display:block;background:var(--red);height:clamp(13px,3.4vw,48px);width:44%;transform:skewY(-11deg)}
+.bill-stripes i:nth-child(1){left:-24%;top:26%}
+.bill-stripes i:nth-child(2){left:-28%;top:48%}
+.bill-stripes i:nth-child(3){right:-28%;top:10%}
+.bill-stripes i:nth-child(4){right:-23%;top:32%}
+.bill-masthead{position:relative;width:100%;display:flex;justify-content:center;align-items:center}
+.bill-logo{width:min(55%,650px);height:min(34vh,350px);object-fit:contain;display:block;filter:drop-shadow(0 4px 0 #071b3310)}
+.bill-stage{position:relative;container-type:inline-size;display:flex;align-items:center;justify-content:center;isolation:isolate;flex:1;min-height:0}
+.bill-stage h1{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);font-size:clamp(55px,8.9cqw,140px);line-height:.85;letter-spacing:-.035em;display:flex;justify-content:space-between;align-items:center;z-index:0;color:var(--navy);pointer-events:none}
+.bill-stage h1 span{display:block}
+.bill-gloves{width:min(54%,580px);max-height:min(51vh,585px);display:grid;place-items:center;position:relative;z-index:1;mix-blend-mode:multiply;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.bill-gloves img{width:100%;max-height:min(51vh,585px);object-fit:contain}
+.bill-gloves:hover{transform:scale(1.025)}
+.bill-actions{position:relative;z-index:2;display:grid;grid-template-columns:1fr auto 1fr;gap:15px;align-items:end;margin-top:3px}
+.bill-origin{font-size:12px;line-height:1.6;letter-spacing:.02em}
+.bill-origin strong{font-size:13px}
+.bill-gym-link{display:flex;align-items:center;justify-self:end;gap:10px;font-size:14px;font-weight:700;padding:12px 0;border-bottom:1px solid currentColor}
+.fight-ticket{display:flex;align-items:stretch;background:var(--red);color:white;min-height:68px;width:clamp(250px,27vw,380px);font:400 32px/1 Bebas,sans-serif;letter-spacing:.03em;position:relative;transition:background .2s;box-shadow:0 5px 0 #101b3b}
+.fight-ticket>span:first-child{flex:1;display:flex;align-items:center;justify-content:center;padding:14px 18px}
+.fight-ticket .ticket-end{width:65px;display:grid;place-items:center;border-left:1px dashed #ffffff85;position:relative}
+.ticket-end::before,.ticket-end::after{content:"";width:10px;height:10px;background:var(--paper);position:absolute;left:-5px;border-radius:50%}
+.ticket-end::before{top:-5px}.ticket-end::after{bottom:-5px}
+.fight-ticket:hover{background:#a70d19}
+.catalog-section{padding-block:65px}
+.corner-work{min-height:560px;display:grid;grid-template-columns:1.1fr 1fr;background:var(--navy);color:var(--paper);position:relative;overflow:hidden}
+.corner-work-image{position:relative;overflow:hidden;background:var(--paper);clip-path:polygon(0 0,92% 0,100% 100%,0 100%)}
+.corner-work-image img{width:100%;height:100%;object-fit:cover;transform:scale(1.48);transform-origin:47% 41%}
+.corner-work-content{padding:clamp(50px,6.5vw,100px) clamp(28px,4.5vw,72px) 65px;align-self:center}
+.corner-work h2{font-size:clamp(50px,5.7vw,90px);letter-spacing:-.02em;margin-bottom:10px}
+.corner-work-content>p{color:#d9dce4;max-width:380px;margin-bottom:30px}
+.training-guide{max-width:460px;margin-bottom:30px}
+.guide-options{display:flex;flex-direction:column;border-top:1px solid #ffffff42}
+.guide-options button{display:flex;align-items:center;justify-content:space-between;gap:12px;border:0;border-bottom:1px solid #ffffff42;background:transparent;color:white;padding:13px 0;text-align:left;min-height:47px;font-weight:700}
+.guide-options button[aria-pressed="true"]{color:#ffb6bb}
+.guide-copy{font-size:14px;line-height:1.5;min-height:84px;margin-top:14px;color:#f1eee6}
+.ticket-light{background:#f1eee6;color:var(--navy);box-shadow:0 5px 0 #c41422;max-width:100%}
+.ticket-light:hover{background:#d9d4c5}.ticket-light .ticket-end{border-color:#0c1b3b55}.ticket-light .ticket-end::before,.ticket-light .ticket-end::after{background:var(--navy)}
+.gym-bill{position:relative;background:var(--paper)}
+.gym-bill-image{height:clamp(320px,48vw,660px);overflow:hidden;background:var(--navy)}
+.gym-bill-image img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.gym-bill-caption{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:30px;padding:35px var(--space) 40px;margin-top:-40px;position:relative;background:var(--red);color:white;clip-path:polygon(0 0,100% 40px,100% 100%,0 100%);padding-top:76px}
+.gym-bill-caption h2{font-size:clamp(55px,7.2vw,114px);letter-spacing:-.025em}
+.gym-bill-caption p{max-width:420px;margin-bottom:18px;font-size:17px}
+.gym-bill-caption .btn{background:var(--paper);color:var(--navy)}
+.gym-bill-caption .btn:hover{background:#ddd9cf}
+.program-bill{display:grid;grid-template-columns:repeat(3,1fr);background:var(--navy);color:white}
+.program-bill a{display:flex;justify-content:space-between;gap:10px;align-items:center;border-right:1px solid #ffffff36;padding:30px clamp(17px,3vw,45px);font:400 clamp(24px,3vw,45px)/1 Bebas,sans-serif}
+.program-bill a:last-child{border:0}
+.program-bill a:hover{background:#1e3458}
+/* Merchandise interiors: continuous warm surface, large photography, minimal controls. */
+.shop-masthead{display:flex;align-items:center;justify-content:space-between;gap:26px;padding:28px var(--space) 26px;border-bottom:5px solid var(--red);background:var(--paper)}
+.shop-masthead h1{font-size:clamp(55px,8vw,126px);letter-spacing:-.03em}
+.shop-masthead img{width:clamp(150px,23vw,320px);height:auto}
+.shop-content{padding-top:32px}
+.shop-tools input,.shop-tools select{background:#fffdf7}
+.product-image{background:#e8e4da}
+.product-image img,.gallery-main img{mix-blend-mode:multiply}
+.product-image .product-arrow{background:var(--red);color:white;box-shadow:none}
+.product-caption h3{font-weight:700}
+.product-detail{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(20px,4vw,64px)}
+.gallery-main{background:#e8e4da}
+.gallery-main img{max-height:100%;object-fit:contain}
+.product-info{padding-top:18px}
+.product-info h1{font-size:clamp(45px,5vw,80px);letter-spacing:-.02em}
+.launch-note{background:#e5e0d4}
+.option-row button,.quantity button{background:#fffdf7}
+.page-hero{background:var(--paper);color:var(--navy);border-bottom:5px solid var(--red)}
+.page-hero p{color:#535760}
+.story-split{background:var(--navy)}
+.story-split .story-copy{padding:clamp(30px,4vw,70px)}
+.story-split .story-copy h1{letter-spacing:-.025em}
+.story-split .flag-rule{display:none}
+.btn.primary{background:var(--red)}
+.brand-footer{background:#e6e2d8;color:var(--navy);padding:42px var(--space) 18px}
+.footer-poster{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;margin-bottom:38px}
+.footer-poster img{width:min(100%,480px)}
+.footer-location h2{font-size:clamp(36px,4vw,65px);margin-bottom:10px}
+.footer-location p{margin-bottom:8px;font-size:15px}
+.footer-location>a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.footer-social{display:flex;gap:18px;margin-top:14px}
+.footer-social a{display:grid;place-items:center;min-width:44px;min-height:44px}
+.footer-navigation{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;border-top:1px solid #c2c0b8;padding-top:26px}
+.footer-navigation h3{font:400 28px/1.2 Bebas,sans-serif;margin-bottom:12px}
+.footer-navigation a{display:block;font-size:14px;margin-bottom:10px}
+.footer-navigation a:hover,.footer-location a:hover{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.footer-credit{display:flex;justify-content:space-between;align-items:center;gap:14px;border-top:1px solid #c2c0b8;margin-top:27px;padding-top:17px;color:#4c5261}
+.footer-credit a{text-decoration:underline;text-underline-offset:3px}
+@media(min-width:1000px) and (max-height:750px){.fight-bill{min-height:100svh}.bill-logo{height:32vh}.bill-gloves,.bill-gloves img{max-height:48vh}.fight-ticket{min-height:60px}}
+@media(min-width:1000px) and (min-height:940px){.fight-bill{min-height:900px}}
+@media(max-width:999px){
+ :root{--rail:0px;--space:clamp(20px,4vw,34px)}
+ .corner-rail{display:none}
+ .mobile-dock{position:fixed;z-index:30;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(4,1fr);background:var(--navy);color:#fff;padding:0 0 env(safe-area-inset-bottom,0px);box-shadow:0 -3px 18px #0c1b3b22}
+ .mobile-dock>a,.mobile-dock>button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:transparent;border:0;color:white;font:700 11px/1.2 DM,sans-serif;min-height:62px;max-width:100%;padding:8px 3px}
+ .mobile-dock>a[aria-current="page"]{background:var(--red)}
+ body{padding-bottom:calc(62px + env(safe-area-inset-bottom,0px))}
+ .fight-bill{min-height:auto;padding:25px var(--space) 30px}
+ .bill-logo{width:min(65%,560px);height:auto;max-height:300px}
+ .bill-stage{flex:none;min-height:0}
+ .bill-stage h1{font-size:8.8cqw}
+ .bill-gloves{width:54%;max-height:none}.bill-gloves img{max-height:none}
+ .corner-work{min-height:460px}
+ .corner-work-content{padding:35px 25px}
+ .corner-work h2{font-size:clamp(40px,6vw,65px)}
+}
+@media(max-width:640px){
+ .fight-bill{padding:20px 16px 29px;min-height:calc(100svh - 62px);justify-content:space-between}
+ .bill-stripes{height:29%}
+ .bill-stripes i{height:16px;width:40%}
+ .bill-stripes i:nth-child(1){left:-29%;top:21%}
+ .bill-stripes i:nth-child(2){left:-32%;top:34%}
+ .bill-stripes i:nth-child(3){right:-29%;top:13%}
+ .bill-stripes i:nth-child(4){right:-27%;top:25%}
+ .bill-logo{width:min(91%,400px);height:clamp(190px,32svh,260px);max-height:none}
+ .bill-stage{display:flex;flex-direction:column;gap:0;margin-top:8px}
+ .bill-stage h1{position:relative;transform:none;top:auto;left:auto;right:auto;display:flex;justify-content:center;gap:.18em;white-space:nowrap;width:100%;font-size:clamp(52px,13.7cqw,87px);letter-spacing:-.045em;margin:0}
+ .bill-gloves{width:min(100%,390px);margin-top:-1px}
+ .bill-gloves img{width:100%;height:min(39svh,355px);object-fit:contain}
+ .bill-actions{grid-template-columns:1fr 1fr;align-items:center;gap:17px 12px;margin-top:5px}
+ .bill-actions .fight-ticket{grid-column:1/-1;grid-row:1;width:100%;min-height:59px}
+ .fight-ticket{font-size:28px;width:100%;min-height:58px}
+ .fight-ticket .ticket-end{width:62px}
+ .bill-origin{font-size:11px;line-height:1.4}.bill-origin strong{font-size:11px}
+ .bill-gym-link{font-size:13px;padding:6px 0}
+ .corner-work{display:flex;flex-direction:column}
+ .corner-work-image{height:290px;clip-path:polygon(0 0,100% 0,100% 100%,0 92%)}
+ .corner-work-image img{transform:scale(1.32);transform-origin:42% 35%}
+ .corner-work-content{padding:22px 22px 40px;width:100%}
+ .corner-work h2{font-size:60px}
+ .corner-work-content>p{margin-bottom:18px}
+ .guide-copy{min-height:67px}.training-guide{margin-bottom:20px}
+ .gym-bill-image{height:290px}
+ .gym-bill-caption{grid-template-columns:1fr;gap:16px;clip-path:polygon(0 0,100% 25px,100% 100%,0 100%);margin-top:-25px;padding:45px 22px 28px}
+ .gym-bill-caption h2{font-size:clamp(65px,14vw,92px)}
+ .gym-bill-caption h2 br{display:none}
+ .gym-bill-caption p{font-size:15px}
+ .program-bill{display:flex;flex-direction:column}
+ .program-bill a{padding:18px 22px;font-size:32px;border-right:0;border-bottom:1px solid #ffffff36}
+ .shop-masthead{padding:24px 20px;gap:11px}.shop-masthead h1{font-size:clamp(42px,11vw,75px)}.shop-masthead img{width:35%;max-width:180px}
+ .product-detail{grid-template-columns:1fr;gap:18px}.product-info{padding-top:0}
+ .footer-poster{grid-template-columns:1fr;gap:19px;margin-bottom:25px}
+ .footer-poster img{width:min(100%,350px);margin-inline:auto}
+ .footer-location h2{font-size:43px}
+ .footer-navigation{grid-template-columns:1fr 1fr;gap:20px}
+ .brand-footer{padding:30px 22px 20px}.footer-credit{flex-direction:column;align-items:flex-start;gap:5px}
+ .corner-menu-content{padding:20px}
+ .corner-search .btn{gap:10px;padding-inline:13px}
+}
+@media(max-width:360px){.bill-logo{height:180px}.bill-stage h1{font-size:13.3cqw}.bill-gloves img{height:32svh}.fight-bill{min-height:auto}}
+@media(prefers-reduced-motion:reduce){.bill-gloves,.rail-nav a svg{transition:none}}

@@ -1,13 +1,10 @@
 # Component contracts
-- Header: client-selected updated logo, Shop/Gym/About/Contact, search and bag; mobile disclosure, keyboard-accessible buttons.
-- Hero: asymmetric editorial product stage, live featured image and product link; one product is not duplicated in a grid.
+- Corner rail: desktop vertical site navigation; active links; search and bag. Mobile bottom Shop/Gym/Menu/Bag dock. Native modal menu and search, escape/dismiss; no conventional header.
+- Fight bill: full-size transparent brand masthead, actual local glove studio photo on continuous canvas, one primary ticket purchase path. Live shop collection only if Shopify catalog data is available.
+- Training guide: accessible pressed-state controls and one context-specific guidance response. No fabricated fit or weight specifications.
 - ProductCard: canonical /products/[handle], image, title, live price only if available.
 - ProductDetail: gallery, live options, exact variant availability, quantity, add-to-bag; preview displays contact CTA instead.
-- Cart: persisted Shopify cart ID and server-authoritative lines; quantity updates and remove; checkoutUrl from API only; error and empty state.
-- ProgramCard: authentic image, program title and action; program pages display current published schedule and pricing.
-- Footer: gym, shop and support links, contact and verified social destinations only.
-- All interactions are keyboard reachable, clear focus, no hidden hover-only actions.
-
-- Fight-poster home: layered decorative SVG/CSS flag motifs, direct product and shop links, accessible native glove guide disclosures, documentary gym story and program links.
-
-- RingShowcase: real catalog photos, optional thumbnails, toggle image zoom, product link and four navigation corners. CornerGuide: three training contexts with general coach-led advice, no invented product recommendations.
+- Cart: persisted Shopify cart ID and server-authoritative lines; quantity updates/remove; checkoutUrl from API only; error and empty state.
+- Program links: authentic photo and direct routes to schedule and pricing; all published program routes preserved.
+- Footer: original PNG directly on warm neutral canvas, location, contact, verified social links, shop and support links, live Shopify policies.
+- All interactions are keyboard reachable, with clearly labeled controls, visible focus, no hover-only actions.

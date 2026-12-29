@@ -1,6 +1,9 @@
 'use client';
 import {useState} from 'react';
-import Link from 'next/link';
 import Icon from './Icon';
-const choices=[{name:'Heavy bag',text:'Look for a secure fit with your hand wraps on. Ask your coach which glove weight suits your bag sessions.'},{name:'Sparring',text:'Confirm the required glove weight and padding with your gym before sparring. Your coach can help you choose.'},{name:'First pair',text:'Start with your coach’s advice on weight, fit and closure. Try gloves with your hand wraps on if possible.'}];
-export default function CornerGuide(){const [active,setActive]=useState(0);return <section id="glove-guide" className="arena-guide"><div className="arena-guide-left"><h2>Find your<br/>gloves.</h2><div className="arena-guide-options" aria-label="Training type">{choices.map((c,i)=><button type="button" key={c.name} aria-pressed={i===active} onClick={()=>setActive(i)}>{c.name}<Icon name="arrow"/></button>)}</div></div><div className="arena-guide-answer" aria-live="polite"><Icon name="star" size={48}/><h3>{choices[active].name}</h3><p>{choices[active].text}</p><Link href="/contact" className="btn outline-light">Ask a coach <Icon name="arrow"/></Link></div></section>}
+const options=[
+ ['Heavy bag','For bag work and pad sessions, ask your coach about the appropriate glove weight and wrist support for your training.'],
+ ['Sparring','Sparring glove weight and padding should meet your gym’s requirements. Confirm the right fit with your coach before training.'],
+ ['Getting started','New to boxing? A coach can help you select a suitable weight, fit and hand wraps for your first sessions.']
+];
+export default function CornerGuide(){const [selected,setSelected]=useState(0);return <div className="training-guide"><div className="guide-options" aria-label="Training type">{options.map(([label],i)=><button key={label} type="button" onClick={()=>setSelected(i)} aria-pressed={selected===i}>{label}<Icon name={selected===i?'minus':'plus'} size={19}/></button>)}</div><p className="guide-copy" aria-live="polite">{options[selected][1]}</p></div>}

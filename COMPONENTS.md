@@ -7,3 +7,5 @@
 - ProgramCard: authentic image, program title and action; program pages display current published schedule and pricing.
 - Footer: gym, shop and support links, contact and verified social destinations only.
 - All interactions are keyboard reachable, clear focus, no hidden hover-only actions.
+
+- Fight-poster home: layered decorative SVG/CSS flag motifs, direct product and shop links, accessible native glove guide disclosures, documentary gym story and program links.

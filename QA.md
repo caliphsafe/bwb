@@ -10,3 +10,6 @@
 ## Revision 2
 - [ ] New layout build, rendered desktop/mobile checks and interaction review pending.
 - [ ] Replace navigation-sized logo with higher-resolution optimized asset before final approval.
+
+## Revision 3
+- [ ] Verify production build and desktop/mobile poster composition, keyboard navigation, guide disclosures and product links.

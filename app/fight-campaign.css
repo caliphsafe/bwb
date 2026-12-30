@@ -53,3 +53,18 @@ body{background:var(--canvas);color:var(--navy)}h1,h2{letter-spacing:-.02em}.btn
 }
 @media(max-width:360px){.fight-dock>a,.fight-dock>button{font-size:9px}.fight-dock-icon svg{width:23px;height:23px}.campaign-type h1{font-size:74px}.fight-section-head h2{font-size:49px}.focus-mitt-link h3{font-size:28px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Keep the campaign headline, gloves and shopping action simultaneously visible. */
+@media(min-width:761px){
+ .fight-campaign{height:clamp(510px,calc(100svh - 210px),760px);min-height:0;grid-template-rows:minmax(0,1fr) auto;padding-top:24px}
+ .campaign-type{grid-column:1;min-width:0;position:relative;z-index:2}
+ .campaign-type h1{font-size:clamp(100px,15.1vw,230px);line-height:.76}
+ .campaign-object{width:min(58vw,70svh,850px);margin:0;justify-self:center;align-self:center}
+ .fight-button{min-width:265px}
+}
+@media(max-width:760px){
+ .campaign-object{margin:-8% -5% -8% 8%;width:min(108%,470px)}
+ .campaign-type{position:relative;z-index:2}
+ .campaign-type h1{font-size:clamp(74px,17.7vw,135px)}
+}
+@media(max-width:360px){.campaign-type h1{font-size:68px}.campaign-object{margin-top:-6%}}

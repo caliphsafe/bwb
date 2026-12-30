@@ -68,3 +68,6 @@ body{background:var(--canvas);color:var(--navy)}h1,h2{letter-spacing:-.02em}.btn
  .campaign-type h1{font-size:clamp(74px,17.7vw,135px)}
 }
 @media(max-width:360px){.campaign-type h1{font-size:68px}.campaign-object{margin-top:-6%}}
+
+@media(max-width:760px){.campaign-object{width:min(100%,470px);margin:-6% 0 -7%;justify-self:center}.fight-dock>a,.fight-dock>button{font-size:11px}}
+@media(max-width:360px){.fight-dock>a,.fight-dock>button{font-size:10px}}

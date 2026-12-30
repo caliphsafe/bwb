@@ -38,3 +38,9 @@
 ## Fight campaign reconstruction
 - [x] Original three campaign photographs retained; source-specific vector outlines derived from the actual red, black and blue image pixels. No synthetic product artwork.
 - [ ] Build and deployed route checks; rendered viewport visual and interaction audit pending. Existing live Shopify and accessibility launch gates remain.
+
+### Campaign release evidence (b9b0cd0)
+- [x] Vercel production build and 13 regression tests passed on preceding campaign commit; b9b0cd0 deployment READY. Eight primary routes returned HTTP 200. Correct two gold mitt photos verified.
+- [x] Browser QA of b9b0cd0: six routes at 1440, 820, 390 and 320 px (24 checks), zero horizontal overflow, zero detected broken loaded images, all local fonts loaded, zero page errors. Desktop and mobile opening screenshots reviewed. Shop CTA inside initial viewport at tested sizes. Mobile navigation, mitt filter (one product), correct second mitt image, zoom/Escape and cart open/close passed.
+- [x] Follow-up refinement: center mobile photo and replace abstract gym glyph with hanging heavy bag; slightly larger dock labels. Final commit deployment and regression recheck pending.
+- [ ] Full manual WCAG and every route's visual audit; real Shopify checkout, account, stock, taxes, shipping and merchant photo mapping remain launch gates.

@@ -13,8 +13,7 @@ export default function ProductDetail({product:p}){
  const image=view||selectedProductImage(p,variant);
  const options=p.options.filter(o=>!(o.name==='Title'&&o.values.length===1&&o.values[0]==='Default Title'));
  function choose(name,value){setSelected(s=>({...s,[name]:value}));setView(null)}
- const images=[...new Map([...(p.images?.nodes||[]),...variants.map(v=>v.image).filter(Boolean)].filter(im=>im?.url).map(im=>[im.url,im])).values()];
- const values=Object.entries(selected);
+ const images=[...new Map([p.featuredImage,...(p.images?.nodes||[]),...variants.map(v=>v.image).filter(Boolean)].filter(im=>im?.url).map(im=>[im.url,im])).values()];
  const price=variant?.price||p.priceRange?.minVariantPrice;
  return <section className="product-detail club-detail wrap">
  <div className="gallery club-gallery"><Link className="back-link" href="/shop">All equipment</Link><div className="gallery-main">{image?<><img src={image.url} alt={image.altText||p.title} fetchPriority="high"/><button className="gallery-zoom" type="button" aria-label="Enlarge product image" onClick={()=>zoom.current?.showModal()}><Icon name="plus" size={25}/></button></>:<div className="no-image">{p.images?.nodes?.length?'Selected option photo unavailable. Browse product photos below.':'Image unavailable'}</div>}</div>
@@ -29,6 +28,6 @@ export default function ProductDetail({product:p}){
  {options.map(o=><fieldset className="options" key={o.name}><legend>{o.name}: <strong>{selected[o.name]}</strong></legend><div className="option-row">{o.values.map(value=>{const available=variants.some(v=>v.availableForSale&&v.selectedOptions.some(s=>s.name===o.name&&s.value===value));return <button type="button" key={value} disabled={!available} className={selected[o.name]===value?'selected':''} aria-pressed={selected[o.name]===value} onClick={()=>choose(o.name,value)}>{value}{!available?' (sold out)':''}</button>})}</div></fieldset>)}
  {!variant&&<p className="notice" role="status">This option combination is unavailable. Choose a different option.</p>}
  <div className="buy-row purchase-row-live"><div className="quantity"><button onClick={()=>setQty(Math.max(1,qty-1))} aria-label="Decrease quantity" disabled={qty===1}><Icon name="minus" size={16}/></button><span aria-live="polite">{qty}</span><button onClick={()=>setQty(Math.min(99,qty+1))} aria-label="Increase quantity" disabled={qty===99}><Icon name="plus" size={16}/></button></div><button className="btn primary" disabled={!variant?.availableForSale||busy||loading} onClick={()=>variant?.availableForSale&&add(variant.id,qty)}>{busy?'Adding…':!variant?'Unavailable':!variant.availableForSale?'Sold out':'Add to cart'} <Icon name="bag"/></button></div>
- {values.length>0&&<details><summary>Selected specifications</summary><dl className="equipment-specs">{values.map(([name,value])=><div key={name}><dt>{name}</dt><dd>{value}</dd></div>)}</dl></details>}</>}
+</>}
  <details><summary>Choosing your equipment</summary><p>Contact the Body Work Boxing team for advice on fit and training needs.</p><Link href="/contact">Contact us</Link></details><details><summary>Shipping and returns</summary><p>{p.preview?'Contact us for ordering and fulfillment details.':'Shipping options and costs are shown at checkout. For returns, contact the Body Work Boxing team.'}</p><Link href="/contact">Get help</Link></details></div></section>
 }

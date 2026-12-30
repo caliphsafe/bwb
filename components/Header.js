@@ -5,7 +5,7 @@ import {usePathname} from 'next/navigation';
 import Icon from './Icon';
 import {useCart} from './Cart';
 
-const links=[['Home','/'],['Shop gloves','/shop'],['The gym','/gym'],['Our story','/about'],['Contact','/contact']];
+const links=[['Home','/'],['Equipment','/shop'],['The gym','/gym'],['Our story','/about'],['Contact','/contact']];
 const isActive=(path,href)=>path===href||(href==='/shop'&&path.startsWith('/products/'))||(href==='/gym'&&['/adult-classes','/kids-classes','/private-lessons'].includes(path));
 function RailIcon({name}) {
  if(name==='gym')return <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><path d="M4 3v18M20 3v18M4 6h16M4 12h16M4 18h16"/><path d="M2 21h4M18 21h4"/></svg>;

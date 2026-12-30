@@ -1,0 +1,67 @@
+/* The equipment room: a boxing-ring frame built from the original colors. */
+:root{--ring-ink:#0c1b3b;--ring-red:#c41422;--ring-white:#fff;--rail:174px}
+.corner-rail{background:#f1eee6;border-right:3px solid var(--navy);padding-inline:13px}
+.rail-nav a{position:relative;padding-block:15px}
+.rail-nav a[aria-current="page"]{clip-path:polygon(0 0,100% 0,92% 100%,0 100%);padding-right:22px}
+.rail-tools{border-top:3px solid var(--navy)}
+.ring-showroom{position:relative;background:var(--navy);padding:18px 20px 0;overflow:hidden}
+.ring-canvas{position:relative;background:#fff;isolation:isolate}
+.ring-masthead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,.9fr);align-items:center;gap:clamp(12px,2vw,30px);padding:clamp(16px,2vw,30px) clamp(24px,3vw,48px) 12px;min-height:245px}
+.ring-logo{width:100%;height:clamp(180px,25vw,330px);object-fit:contain;grid-column:2;grid-row:1}
+.ring-title{grid-column:1;grid-row:1}
+.ring-title h1{font-size:clamp(40px,5.5vw,91px);letter-spacing:-.025em;line-height:.88;overflow-wrap:normal}
+.ring-title p{font-size:13px;line-height:1.3;margin-top:15px}
+.ring-entry{display:flex;flex-direction:column;align-items:stretch;gap:15px;grid-column:3;grid-row:1;min-width:0}
+.ring-action{display:flex;gap:12px;justify-content:space-between;align-items:center;background:var(--red);color:white;padding:14px 15px;font:400 clamp(24px,2.6vw,38px)/1 Bebas,Impact,sans-serif;min-height:64px;box-shadow:0 5px 0 var(--navy)}
+.ring-action:hover{background:#a90f1a}
+.ring-secondary{display:flex;justify-content:space-between;align-items:center;gap:9px;padding:8px 0;font-weight:700;font-size:14px}
+.ring-secondary:hover{text-decoration:underline}
+.ring-ropes{position:relative;z-index:1;height:23px;display:flex;flex-direction:column;justify-content:space-between;margin-inline:-20px;padding:0 8px;background:#fff}
+.ring-ropes i{height:4px;background:linear-gradient(90deg,#ae101e 0 33%,#1c315b 33% 67%,#ae101e 67% 100%);border-radius:3px;box-shadow:0 1px 2px #09152a40}
+.ring-ropes i:nth-child(2){background:#e2e0d9}
+.ring-ropes::before,.ring-ropes::after{content:"";position:absolute;top:-9px;bottom:-9px;width:12px;border-radius:2px;background:var(--red);box-shadow:inset -3px 0 #0002}
+.ring-ropes::before{left:0}.ring-ropes::after{right:0;background:var(--navy)}
+.ring-display{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:8px clamp(12px,2vw,25px) 18px;gap:clamp(12px,1.8vw,28px);background:#fff}
+.ring-station{min-width:0;display:flex;flex-direction:column;justify-content:space-between}
+.station-photo{aspect-ratio:1;display:grid;place-items:center;overflow:hidden;background:white}
+.station-photo img{width:100%;height:100%;object-fit:contain;transition:transform .35s ease}
+.ring-station:hover .station-photo img{transform:scale(1.045)}
+.station-caption{min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 4px 0;border-top:2px solid var(--navy)}
+.station-caption h2{font-size:clamp(27px,3.3vw,50px);line-height:1}
+.station-arrow{color:var(--red);width:38px;height:38px;display:grid;place-items:center}
+.ring-station:hover .station-arrow{background:var(--red);color:#fff}
+.ring-apron{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;padding:10px 15px 14px;color:white}
+.ring-apron>span{font:400 clamp(24px,3.6vw,54px)/1 Bebas,Impact,sans-serif;letter-spacing:.045em}
+.ring-apron a{font-size:14px;font-weight:700;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.ring-apron a:hover{text-decoration:underline}
+.equipment-lineup{padding-block:48px 66px}
+.lineup-heading{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.lineup-heading h2{font-size:clamp(42px,5.2vw,75px);max-width:80%}
+.equipment-lineup .product-grid,.equipment-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.equipment-card .product-image{background:#fff;aspect-ratio:1}
+.equipment-card .product-image img,.gallery-main img{mix-blend-mode:normal}
+.equipment-card .card-primary{grid-area:1/1}
+.equipment-card .card-alternate{grid-area:1/1;opacity:0;transition:opacity .25s ease}
+.equipment-card:hover .card-alternate,.equipment-card:focus-visible .card-alternate{opacity:1}
+.equipment-card .product-arrow{z-index:1;background:var(--navy)}
+.equipment-card:hover .product-arrow{background:var(--red)}
+.equipment-card .product-caption h3{font-size:16px;line-height:1.3}
+.equipment-card .product-caption{padding-top:12px}
+.equipment-masthead{background:white;border-bottom:0;position:relative;padding-block:26px 37px;min-height:240px}
+.equipment-masthead::after{content:"";height:18px;position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to bottom,var(--red) 0 4px,#fff 4px 8px,var(--navy) 8px 12px,#fff 12px 14px,var(--red) 14px 18px)}
+.equipment-masthead img{width:clamp(180px,29vw,410px)}
+.equipment-masthead h1{font-size:clamp(62px,9vw,145px);line-height:.86}
+.equipment-tabs{display:flex;flex-wrap:wrap;gap:4px 8px;margin-bottom:26px;padding-bottom:9px;border-bottom:2px solid var(--navy)}
+.equipment-tabs button{padding:10px 16px;background:transparent;border:0;min-height:46px;font:400 25px/1.1 Bebas,Impact,sans-serif;color:var(--navy)}
+.equipment-tabs button[aria-pressed="true"]{background:var(--red);color:#fff}
+.equipment-tabs button:hover:not([aria-pressed="true"]){background:#e4e0d5}
+.product-detail .gallery-main{background:white;aspect-ratio:1}
+.thumbs button{background:#fff;width:94px;height:94px;border:2px solid transparent}
+.thumbs button.selected{border-color:var(--red)}
+.ringside-gym .gym-bill-caption{clip-path:none;margin-top:0;padding-top:35px}
+.ringside-gym .gym-bill-image{height:clamp(300px,42vw,590px)}
+@media(max-width:1190px) and (min-width:1000px){.ring-masthead{grid-template-columns:1fr 1.35fr .9fr;padding-inline:22px;gap:14px}.ring-title h1{font-size:clamp(38px,4.8vw,68px)}.ring-action{font-size:27px;padding-inline:12px}.ring-logo{height:235px}.equipment-grid,.equipment-lineup .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:999px){:root{--rail:0px}.ring-showroom{padding:15px 16px 0}.ring-ropes{margin-inline:-16px}.ring-masthead{padding-inline:22px;min-height:0}.ring-title h1{font-size:clamp(39px,5.6vw,67px)}.ring-logo{height:clamp(155px,26vw,260px)}.ring-action{font-size:clamp(25px,3.5vw,32px);min-height:57px}.ring-entry{gap:12px}.equipment-grid,.equipment-lineup .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.station-caption h2{font-size:clamp(25px,3.7vw,44px)}}
+@media(max-width:640px){.ring-showroom{padding:9px 10px 0}.ring-masthead{display:grid;grid-template-columns:1fr;padding:14px 16px 18px;gap:13px}.ring-logo{grid-column:1;grid-row:1;width:min(100%,400px);height:clamp(190px,57vw,270px);justify-self:center}.ring-title{grid-column:1;grid-row:2;text-align:center}.ring-title h1{font-size:clamp(43px,12vw,72px);line-height:.9}.ring-title h1 br{display:none}.ring-title p{font-size:12px;margin-top:7px}.ring-entry{grid-column:1;grid-row:3;display:flex;flex-direction:row;gap:14px;align-items:center}.ring-action{flex:1;font-size:27px;min-height:55px;padding:11px 12px;gap:6px}.ring-secondary{flex-shrink:0;font-size:13px}.ring-ropes{margin-inline:-10px;height:19px;padding-inline:6px}.ring-ropes i{height:3px}.ring-ropes::before,.ring-ropes::after{width:9px}.ring-display{grid-template-columns:repeat(2,minmax(0,1fr));padding:8px 12px 14px;gap:13px}.ring-station:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:12px}.ring-station:first-child .station-caption{flex-direction:column;align-items:flex-start;justify-content:center;border-top:0;gap:10px}.ring-station:first-child .station-caption h2{font-size:clamp(33px,9vw,49px)}.ring-station:first-child .station-arrow{background:var(--red);color:#fff}.station-caption{min-height:42px;padding:5px 0 0;gap:3px}.station-caption h2{font-size:clamp(25px,7vw,39px)}.station-arrow{width:29px;height:32px}.station-arrow svg{width:21px}.ring-apron{padding:12px 5px;min-height:57px}.ring-apron>span{font-size:24px}.ring-apron a{font-size:12px;gap:4px}.ring-apron a svg{width:17px}.equipment-lineup{padding-block:35px 45px}.lineup-heading{align-items:center;margin-bottom:19px;gap:7px}.lineup-heading h2{font-size:35px;max-width:75%}.equipment-grid,.equipment-lineup .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.equipment-card .product-caption h3{font-size:14px}.equipment-masthead{min-height:0;padding:22px 20px 36px;gap:14px}.equipment-masthead h1{font-size:clamp(43px,12vw,68px)}.equipment-masthead img{width:44%;max-width:200px}.equipment-tabs{gap:4px;margin-bottom:19px;display:grid;grid-template-columns:1fr 1fr}.equipment-tabs button{font-size:23px;min-height:43px;padding:8px 7px;text-align:left}.thumbs button{width:74px;height:74px}.ringside-gym .gym-bill-caption{padding-top:29px}}
+@media(max-width:360px){.ring-entry{gap:8px}.ring-action{font-size:24px}.ring-apron>span{font-size:21px}.station-caption h2{font-size:25px}}
+@media(prefers-reduced-motion:reduce){.station-photo img,.equipment-card .card-alternate{transition:none}}

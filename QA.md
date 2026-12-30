@@ -7,3 +7,9 @@
 - [ ] Live Shopify checkout, inventory, taxes, shipping and payment: pending merchant configuration.
 - [ ] Verify current public gym details and photography rights with owner.
 - [ ] Confirm domain redirects, social catalogs, purchase attribution and policies before launch.
+
+## Ringside equipment revision
+- [x] All 10 WebP photo files optimized from the supplied images and blob SHA-1 verified against local bytes.
+- [x] Grouped nine new images into eight distinct preview listings, gold focus mitts have two views, legacy neon full-cuff reference held out of catalog. No cross-product reuse.
+- [ ] New build, test suite and responsive browser review pending verification after commit.
+- [ ] Merchant must confirm exact Shopify product/variant mapping, including whether the two neon cuff constructions are the same SKU, before publishing new photos to live catalog.

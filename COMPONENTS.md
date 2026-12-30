@@ -8,3 +8,6 @@
 - Program links: authentic photo and direct routes to schedule and pricing; all published program routes preserved.
 - Footer: original PNG directly on warm neutral canvas, location, contact, verified social links, shop and support links, live Shopify policies.
 - All interactions are keyboard reachable, with clearly labeled controls, visible focus, no hover-only actions.
+
+- Ring showroom: three category stations, each links to a matching shop filter; the photo is editorial and does not claim a live SKU. No 3D, auto-rotation or duplicate product IDs.
+- Equipment preview: stable descriptive handles, explicit photo groups, no prices or purchase options. Gold mitts have two views; hover alternates only within the same preview product. Live product detail and cart remain Shopify-authoritative.

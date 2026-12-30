@@ -12,3 +12,6 @@ Shopify account, headless channel token, published catalog, policies, payment/fu
 
 ## Revision: fight-bill storefront
 Replace the conventional header and split hero with a large brand-first fight bill and persistent corner navigation. Product and brand remain the primary purchase experience. Preserve API integration, real gym content, route URLs, checkout behavior and merchant configuration requirements.
+
+## Equipment catalog revision
+Add strap gloves, lace-up gloves and focus mitts using the supplied photography. Keep actual photo identity separate from live Shopify SKU/variant identity. Nine newly supplied photos form eight provisional equipment listings; the two gold focus mitt views belong to one listing. The original full-yellow-cuff reference is retained but not published as a separate product or merged into the new black-cuff neon gallery pending confirmation. Live Shopify catalog continues to use merchant-owned images, IDs, prices and stock; the local images are used for editorial and preconnection browsing until merchant mapping is verified.

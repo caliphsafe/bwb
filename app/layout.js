@@ -1,5 +1,5 @@
 import './globals.css';
-import './club.css';
+import './fight-campaign.css';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import {CartProvider} from '../components/Cart';

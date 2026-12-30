@@ -21,3 +21,6 @@ Clubhouse masthead, opposing corner glove spread, interactive equipment index, e
 
 ## Navigation correction
 Replace the mobile Menu overlay with direct Home, Shop, Gym, About, Contact and Cart actions. Search and category filtering live on Shop. Merchant account link remains conditional and available in the footer. Preserve all existing routes and commerce logic.
+
+## Fight campaign reconstruction
+Rebuild site visual architecture with campaign-specific design, new masthead, product silhouettes, editorial equipment display, revised shop and supporting pages, direct mobile nav and footer. Preserve all photo groupings, Shopify and routes. No domain migration.

@@ -9,3 +9,6 @@
 - Original SVG club icons share consistent stroke width, existing recognizable shopping controls. Reduced motion and touch-friendly targets throughout.
 
 - DockIcon: original consistent 28px icons with visible labels; route hierarchy resolves exactly one current section. Safe-area and sticky purchase row offsets share the same dock token.
+
+## Campaign reconstruction (supersedes prior visual contracts)
+- Fight masthead: one brand sign, direct desktop links; mobile six direct labeled actions with no second menu. Cart opens existing modal. CampaignGloves uses only a mask specific to the corresponding original image; original studio images remain unchanged. Hero and category campaigns are separate from merchant SKU associations. Actual product links in preview only when exact handles exist. Equipment rack and detail preserve original product and cart behavior. Footer signboard and directory replace club footer.

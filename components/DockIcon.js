@@ -1,12 +1,12 @@
-// Original unified 28px navigation icon set. Labels are always visible.
-export default function DockIcon({name}){
+// A consistent 24px icon family; recognizable silhouettes with optically balanced detail.
+export default function DockIcon({name,size=26}){
  const drawings={
- home:<><path d="M3.5 12.5 14 3.5l10.5 9"/><path d="M6.5 10.5v13h15v-13M11 23.5v-7h6v7"/></>,
- gloves:<><path d="M6.5 18c-2.9-3-4.5-6.1-4-9.6C3 4.4 6.6 2.5 10.6 3c4.2.5 6.4 3.4 6.4 7.2v1.3l1.7-1.1c2.2-1.4 4.9.2 4.9 2.7 0 2.4-2.3 4.1-5.5 5.5L17 24H7.5z"/><path d="M7 19h10.7M7.5 21.8h9.7M17 11.5l-3.8 3"/></>,
- gym:<><path d="M4 5v19M24 5v19M4 8h20M4 13h20M4 18h20M2 24h4M22 24h4"/><path d="M4 3h4v5H4M20 3h4v5h-4"/></>,
- about:<><path d="M14 2.8 24 7v8.2c0 5-4.5 8-10 10-5.5-2-10-5-10-10V7z"/><path d="M14 9v.2M14 13v7" strokeWidth="2.1"/></>,
- contact:<><path d="M4 4h20v16H12l-6 4v-4H4z"/><path d="M8 9h12M8 14h8"/></>,
- cart:<><path d="M5 9h18l2 15H3L5 9Z"/><path d="M10 10V7a4 4 0 0 1 8 0v3"/></>
+ home:<><path d="m3 10 9-7.5L21 10v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></>,
+ gloves:<><path d="M6.6 17.1c-1.9-2-3.7-4.7-3.7-8.2A6.4 6.4 0 0 1 9.4 2.5h1.1c4.1 0 6.4 2.5 6.4 6.6v2l1.3-.9c2.1-1.3 4.4.1 4.4 2.2 0 2.8-3.2 4.1-5.5 5.2l-.7 3.9H7.5z"/><path d="m6.6 17.1 10.5.5M7.2 19.4h9.4M16.9 11.1l-2.8 2.2M5.8 6.1c1-1.4 2.1-1.8 4-1.8"/></>,
+ gym:<><path d="m2.8 8.1 9.2-4.2 9.2 4.2v9.5L12 21.3l-9.2-3.7z"/><path d="M12 12.4v8.9M2.8 8.1l9.2 4.3 9.2-4.3M2.8 11.3l9.2 4.2 9.2-4.2M2.8 14.4l9.2 4.2 9.2-4.2M2.8 6.1v13.5M21.2 6.1v13.5"/></>,
+ about:<><circle cx="12" cy="12" r="9.3"/><path d="M12 10.5v6M12 7.2h.01" strokeWidth="2.3"/></>,
+ contact:<><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-7l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M7 9h10M7 13h6"/></>,
+ cart:<><path d="M5 7.5h14l1.8 12a1.3 1.3 0 0 1-1.3 1.5h-15a1.3 1.3 0 0 1-1.3-1.5z"/><path d="M8 10V6a4 4 0 0 1 8 0v4"/></>
  };
- return <svg width="26" height="26" viewBox="0 0 28 28" fill="none" stroke="currentColor" strokeWidth="1.85" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{drawings[name]}</svg>;
+ return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{drawings[name]}</svg>
 }

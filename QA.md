@@ -34,3 +34,7 @@
 - [x] Removed mobile Menu/More and secondary navigation dialog; direct Home, Shop, Gym, About, Contact and Cart controls in one persistent dock. Desktop Search links directly to shop search. Account remains conditional and accessible in footer.
 - [x] Added regression tests for direct navigation destinations, no nested menu and single active section on nested routes. CSS includes safe-area and purchase bar offset.
 - [ ] Verify new deployment, rendered dock at 320/390/760px, icon legibility, active states, keyboard focus, direct link navigation, cart dismissal and sticky purchase controls. No visual sign-off until rendered testing passes.
+
+## Fight campaign reconstruction
+- [x] Original three campaign photographs retained; source-specific vector outlines derived from the actual red, black and blue image pixels. No synthetic product artwork.
+- [ ] Build and deployed route checks; rendered viewport visual and interaction audit pending. Existing live Shopify and accessibility launch gates remain.

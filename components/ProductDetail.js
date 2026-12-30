@@ -6,7 +6,7 @@ import {useCart} from './Cart';
 import {money,initialSelection,variantFor} from '../lib/commerce';
 export default function ProductDetail({product:p}){
  const variants=p.variants.nodes;
- const [selected,setSelected]=useState(initialSelection(p)),[image,setImage]=useState(p.featuredImage||p.images.nodes[0]),[qty,setQty]=useState(1);
+ const [selected,setSelected]=useState(initialSelection(p)),[image,setImage]=useState(()=>variantFor(variants,initialSelection(p))?.image||p.featuredImage||p.images.nodes[0]),[qty,setQty]=useState(1);
  const {add,busy,loading}=useCart();
  const variant=variantFor(variants,selected);
  const options=p.options.filter(o=>!(o.name==='Title'&&o.values.length===1&&o.values[0]==='Default Title'));

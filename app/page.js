@@ -11,7 +11,7 @@ export default async function Home(){
   <section className="ring-showroom" aria-labelledby="main-title">
    <div className="ring-canvas">
     <div className="ring-masthead">
-     <div className="ring-title"><h1 id="main-title">Boxing<br/>equipment</h1><p>Plymouth, Massachusetts</p></div>
+     <div className="ring-title"><h1 id="main-title">Boxing<br/> equipment</h1><p>Plymouth, Massachusetts</p></div>
      <img className="ring-logo" src="/images/brand.png" alt="Body Work Boxing" fetchPriority="high"/>
      <div className="ring-entry"><Link className="ring-action" href="/shop">Shop equipment <Icon name="arrow" size={28}/></Link><Link className="ring-secondary" href="#our-gym">The gym <Icon name="arrow" size={18}/></Link></div>
     </div>

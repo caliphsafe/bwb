@@ -22,3 +22,10 @@
 - [ ] WCAG 2.2 AA manual and automated audit, runtime observability, and 95/100 target require evidence; do not certify before completion.
 
 - 2026-12-30: first club deployment passed 10 Node tests and compilation. HTTP audit identified missing Icon import on collection route; fixed before final verification. Other checked routes returned 200. Recheck collection after fix.
+
+### Verified release evidence (commit a6f0d201)
+- [x] Vercel production build completed, 10/10 Node regression tests passed, including mocked Shopify cart/API, exact variants, category filtering and image identity checks.
+- [x] HTTP route checks across reconstruction and corrected deployment: all 22 tested page URLs returned 200 after collection import correction; the corrected deployment verified /shop (8 listings), /shop?category=gloves (7), /shop?category=mitts (1), home and the last two product detail routes. Gold focus mitt page includes both matching views. Other product galleries checked against their intended files.
+- [x] Corrected deployment dpl_B7ngok1PtBMVV49FdNxZp8M2F3dk READY, no error/fatal runtime log entries in the checked 30-minute period.
+- [ ] Browser automation: temporary Chromium sandbox could not reliably render pages and closed before viewport/axe/interaction checks completed. Sandbox stopped. Full responsive visual and keyboard/touch QA still required; no 95/100 or WCAG conformance claim.
+- [ ] Real purchase, inventory, shipping, taxes, return policies, payment and hosted account verification depend on Shopify merchant setup. Confirm remaining neon cuff reference with owner.

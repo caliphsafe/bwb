@@ -18,3 +18,6 @@ Add strap gloves, lace-up gloves and focus mitts using the supplied photography.
 
 ## American Boxing Club reconstruction
 Clubhouse masthead, opposing corner glove spread, interactive equipment index, editorial gym and guide, catalogue browsing, product zoom/related items, exact option selection, cart language and mobile purchase row. Keep the live Shopify architecture and preview photo groupings. Customer accounts were not implemented in the prior repository; only show an Account link when SHOPIFY_CUSTOMER_ACCOUNT_URL is configured. No invented specifications, shipping policy, prices or availability. The existing domain remains untouched.
+
+## Navigation correction
+Replace the mobile Menu overlay with direct Home, Shop, Gym, About, Contact and Cart actions. Search and category filtering live on Shop. Merchant account link remains conditional and available in the footer. Preserve all existing routes and commerce logic.

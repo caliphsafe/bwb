@@ -29,3 +29,8 @@
 - [x] Corrected deployment dpl_B7ngok1PtBMVV49FdNxZp8M2F3dk READY, no error/fatal runtime log entries in the checked 30-minute period.
 - [ ] Browser automation: temporary Chromium sandbox could not reliably render pages and closed before viewport/axe/interaction checks completed. Sandbox stopped. Full responsive visual and keyboard/touch QA still required; no 95/100 or WCAG conformance claim.
 - [ ] Real purchase, inventory, shipping, taxes, return policies, payment and hosted account verification depend on Shopify merchant setup. Confirm remaining neon cuff reference with owner.
+
+## Direct primary navigation correction
+- [x] Removed mobile Menu/More and secondary navigation dialog; direct Home, Shop, Gym, About, Contact and Cart controls in one persistent dock. Desktop Search links directly to shop search. Account remains conditional and accessible in footer.
+- [x] Added regression tests for direct navigation destinations, no nested menu and single active section on nested routes. CSS includes safe-area and purchase bar offset.
+- [ ] Verify new deployment, rendered dock at 320/390/760px, icon legibility, active states, keyboard focus, direct link navigation, cart dismissal and sticky purchase controls. No visual sign-off until rendered testing passes.

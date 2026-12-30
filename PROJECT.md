@@ -15,3 +15,6 @@ Replace the conventional header and split hero with a large brand-first fight bi
 
 ## Equipment catalog revision
 Add strap gloves, lace-up gloves and focus mitts using the supplied photography. Keep actual photo identity separate from live Shopify SKU/variant identity. Nine newly supplied photos form eight provisional equipment listings; the two gold focus mitt views belong to one listing. The original full-yellow-cuff reference is retained but not published as a separate product or merged into the new black-cuff neon gallery pending confirmation. Live Shopify catalog continues to use merchant-owned images, IDs, prices and stock; the local images are used for editorial and preconnection browsing until merchant mapping is verified.
+
+## American Boxing Club reconstruction
+Clubhouse masthead, opposing corner glove spread, interactive equipment index, editorial gym and guide, catalogue browsing, product zoom/related items, exact option selection, cart language and mobile purchase row. Keep the live Shopify architecture and preview photo groupings. Customer accounts were not implemented in the prior repository; only show an Account link when SHOPIFY_CUSTOMER_ACCOUNT_URL is configured. No invented specifications, shipping policy, prices or availability. The existing domain remains untouched.

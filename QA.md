@@ -13,3 +13,10 @@
 - [x] Grouped nine new images into eight distinct preview listings, gold focus mitts have two views, legacy neon full-cuff reference held out of catalog. No cross-product reuse.
 - [ ] New build, test suite and responsive browser review pending verification after commit.
 - [ ] Merchant must confirm exact Shopify product/variant mapping, including whether the two neon cuff constructions are the same SKU, before publishing new photos to live catalog.
+
+## American Boxing Club release gates
+- [x] Research and three concept evaluations documented before implementation.
+- [x] Original approved PNG and existing photo identities retained; no new unverified product attributes.
+- [ ] Run build and regression suite; inspect every route and interactions at desktop, tablet and mobile widths.
+- [ ] Real Shopify credentials, SKU/variant image mapping, inventory, shipping, taxes, payment, policies, and customer account configuration are merchant-dependent and unverified. No live-order acceptance until verified.
+- [ ] WCAG 2.2 AA manual and automated audit, runtime observability, and 95/100 target require evidence; do not certify before completion.

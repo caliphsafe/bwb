@@ -20,3 +20,5 @@
 - [ ] Run build and regression suite; inspect every route and interactions at desktop, tablet and mobile widths.
 - [ ] Real Shopify credentials, SKU/variant image mapping, inventory, shipping, taxes, payment, policies, and customer account configuration are merchant-dependent and unverified. No live-order acceptance until verified.
 - [ ] WCAG 2.2 AA manual and automated audit, runtime observability, and 95/100 target require evidence; do not certify before completion.
+
+- 2026-12-30: first club deployment passed 10 Node tests and compilation. HTTP audit identified missing Icon import on collection route; fixed before final verification. Other checked routes returned 200. Recheck collection after fix.

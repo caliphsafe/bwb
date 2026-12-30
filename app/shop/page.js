@@ -1,3 +1,4 @@
+import Icon from '../../components/Icon';
 import {catalog} from '../../lib/shopify';
 import ShopGrid from '../../components/ShopGrid';
 export const metadata={title:'Shop boxing equipment',alternates:{canonical:'/shop'}};
